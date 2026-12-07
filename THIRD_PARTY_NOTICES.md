@@ -15,8 +15,8 @@ as the compliance record.
 - Python 3.11.15
 - macOS arm64 and Windows x64
 - `uv.lock` resolved for Python 3.11 on both target platforms
-- Qt for Python / PySide6 Essentials 6.12.0 and Shiboken6 6.12.0
-- Qt 6.12.0 dynamically loaded libraries used by the packaged application
+- Qt for Python / PySide6 Essentials 6.12.1 and Shiboken6 6.12.1
+- Qt 6.12.1 dynamically loaded libraries used by the packaged application
 - PyInstaller 6.22.3 and PyInstaller Hooks Contrib 2026.7
 - WixToolset.Sdk 5.0.2 for the Windows MSI
 
@@ -24,7 +24,7 @@ as the compliance record.
 from the native locked environment. `third_party_licenses/QT_SOURCES.json` records the exact Qt
 source tags, commits or source-archive hash, and license-text hashes from the prior Qt 6.11.1
 audit. Those source records, attributions, and standalone Qt license texts have not yet been
-refreshed for Qt 6.12.0. Before distributing binaries with the new runtime, regenerate and review
+refreshed for Qt 6.12.1. Before distributing binaries with the new runtime, regenerate and review
 the Qt source notice set and reconcile it with the native packaged libraries on both targets.
 
 ## Runtime Python distributions
@@ -43,10 +43,10 @@ the Qt source notice set and reconcile it with the native packaged libraries on 
 | pandas | 3.1.1 | BSD-3-Clause plus bundled notices | <https://github.com/pandas-dev/pandas> |
 | Pillow | 13.0.0 | MIT-CMU plus bundled codec/library licenses | <https://github.com/python-pillow/Pillow> |
 | pyparsing | 3.3.2 | MIT | <https://github.com/pyparsing/pyparsing> |
-| PySide6 Essentials | 6.12.0 | LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only, or Qt commercial terms when separately obtained | <https://code.qt.io/cgit/pyside/pyside-setup.git/> |
+| PySide6 Essentials | 6.12.1 | LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only, or Qt commercial terms when separately obtained | <https://code.qt.io/cgit/pyside/pyside-setup.git/> |
 | python-dateutil | 2.9.0.post0 | Apache-2.0 OR BSD-3-Clause | <https://github.com/dateutil/dateutil> |
 | SciPy | 1.17.1 | BSD-3-Clause plus bundled native/component licenses | <https://github.com/scipy/scipy> |
-| Shiboken6 | 6.12.0 | LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only, or Qt commercial terms when separately obtained | <https://code.qt.io/cgit/pyside/pyside-setup.git/> |
+| Shiboken6 | 6.12.1 | LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only, or Qt commercial terms when separately obtained | <https://code.qt.io/cgit/pyside/pyside-setup.git/> |
 | six | 1.17.0 | MIT | <https://github.com/benjaminp/six> |
 | tzdata (Windows) | 2026.3 | Apache-2.0; timezone data retains its upstream status/notices | <https://github.com/python/tzdata> |
 
@@ -109,7 +109,7 @@ Replacement and rebuild instructions are in `docs/qt-relinking.md`.
 
 ### Corresponding source availability
 
-The retained Qt 6.11.1 audit source points are (not the Qt 6.12.0 corresponding sources):
+The following links document the retained Qt 6.11.1 source audit.
 
 - Qt Base 6.11.1: <https://github.com/qt/qtbase/tree/v6.11.1>
 - Qt SVG 6.11.1: <https://github.com/qt/qtsvg/tree/v6.11.1>
