@@ -27,10 +27,10 @@ RUNTIME_VERSIONS = {
     "pandas": "3.1.2",
     "pillow": "13.0.0",
     "pyparsing": "3.3.2",
-    "pyside6-essentials": "6.12.0",
+    "pyside6-essentials": "6.12.1",
     "python-dateutil": "2.9.0.post0",
     "scipy": "1.17.1",
-    "shiboken6": "6.12.0",
+    "shiboken6": "6.12.1",
     "six": "1.17.0",
     "tzdata": "2026.3",
 }
@@ -81,7 +81,7 @@ def test_minimal_qt_runtime_excludes_addons_distribution() -> None:
     assert not any(item.split(">=", maxsplit=1)[0] == "pyside6" for item in dependencies)
 
     packages = _lock_packages()
-    assert packages["pyside6-essentials"] == {"6.12.0"}
+    assert packages["pyside6-essentials"] == {"6.12.1"}
     assert "pyside6" not in packages
     assert "pyside6-addons" not in packages
 
